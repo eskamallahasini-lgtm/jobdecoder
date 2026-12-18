@@ -1,0 +1,58 @@
+:root {
+  /* Core Indigo / Purple Surfaces (Reference 1) */
+  --bg-base: #4b4286;
+  --bg-sidebar: #3a3270;
+  --bg-deep: #2b2457;
+  --bg-surface: rgba(58, 50, 112, 0.78);
+  --bg-surface-hover: rgba(68, 59, 130, 0.88);
+  --bg-surface-soft: rgba(255, 255, 255, 0.08);
+  --bg-input: rgba(34, 28, 72, 0.72);
+  --bg-input-focus: rgba(29, 23, 64, 0.9);
+  --bg-dark-ink: #1f1946;
+
+  /* Text Hierarchy (WCAG AA compliant on deep purple/indigo) */
+  --text-primary: #ffffff;
+  --text-secondary: #e4e0ff;
+  --text-muted: #c8c2f4;
+  --text-heading-accent: #9be8f5;
+
+  /* Friendly Flat-Illustration Accents */
+  --accent-aqua: #9be8f5;
+  --accent-sky: #6ec1f0;
+  --accent-coral: #f2a58e;
+  --accent-yellow: #f6c177;
+  --accent-pink: #e88fa8;
+  --accent-mint: #6ee7b7;
+
+  /* Borders, Glows, Shadows */
+  --border-glass: rgba(155, 232, 245, 0.24);
+  --border-subtle: rgba(228, 224, 255, 0.16);
+  --border-active: rgba(155, 232, 245, 0.6);
+  --shadow-card: 0 18px 40px -20px rgba(17, 12, 46, 0.62);
+  --glow-aqua: 0 0 20px rgba(155, 232, 245, 0.25);
+  --focus-ring: rgba(155, 232, 245, 0.75);
+
+  /* Semantic Status Tokens (accessible on dark purple) */
+  --status-success-bg: rgba(110, 231, 183, 0.14);
+  --status-success-border: rgba(110, 231, 183, 0.42);
+  --status-success-text: #a7f3d0;
+
+  --status-warn-bg: rgba(246, 193, 119, 0.16);
+  --status-warn-border: rgba(246, 193, 119, 0.45);
+  --status-warn-text: #fde68a;
+
+  --status-danger-bg: rgba(232, 143, 168, 0.18);
+  --status-danger-border: rgba(242, 165, 142, 0.52);
+  --status-danger-text: #ffd6e0;
+
+  /* Charts, Gauges & Confetti */
+  --chart-track: rgba(228, 224, 255, 0.14);
+  --chart-grid: rgba(228, 224, 255, 0.2);
+  --chart-primary: #9be8f5;
+  --chart-primary-fill: rgba(155, 232, 245, 0.22);
+  --chart-secondary: #6ec1f0;
+  --confetti-1: #9be8f5;
+  --confetti-2: #f2a58e;
+  --confetti-3: #f6c177;
+  --confetti-4: #e88fa8;
+}

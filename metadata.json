@@ -1,0 +1,6 @@
+{
+  "name": "JobDecoder",
+  "description": "Understand any job or internship description in plain English. Paste a posting to get a beginner-friendly role summary, skill breakdown, and learning roadmap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
